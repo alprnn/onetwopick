@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "onetwopick",
+    "slug": "onetwopick",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "onetwopick",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E11D48",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "onetwopick — Hangisini seçsem?",
+      "shortName": "onetwopick",
+      "description": "Arada kaldığın seçenekleri paylaş, topluluk dakikalar içinde oylasın.",
+      "themeColor": "#E11D48",
+      "backgroundColor": "#FAF7F5",
+      "lang": "tr"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "imageWidth": 120,
+          "backgroundColor": "#E11D48",
+          "image": "./assets/images/splash-icon.png"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Kombinini çekmek için kameraya erişmemiz gerekiyor.",
+          "photosPermission": "Paylaşımına fotoğraf eklemek için galerine erişmemiz gerekiyor.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-sharing"
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "reactCompiler": true
+    },
+    "description": "Arada kaldığın seçenekleri fotoğrafla paylaş, topluluk dakikalar içinde oylasın."
+  }
+}

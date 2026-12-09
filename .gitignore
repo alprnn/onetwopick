@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+.vercel/
+dist/
+web-build/
+.env
+.env.*
+!.env.example
+*.zip
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
